@@ -1,0 +1,44 @@
+Package: EUPAS1000000088
+Title: DARWIN EU® Comparing direct and indirect methods to estimate prevalence of chronic diseases using real-world data
+Version: 0.0.3
+Authors@R:
+    c(
+      person("DARWIN EU CC", email = "enquiries@darwin-eu.org", role = c("aut", "cre"))
+    )
+Description: A study package for the P2C1013 Direct and Indidrect Prevalence study.
+             For datapartners IPCI, SIDIAP, and CPRD.
+License: Apache License (>= 2)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    CDMConnector,
+    checkmate,
+    dbplyr,
+    dplyr,
+    ggplot2,
+    graphics,
+    grDevices,
+    IncidencePrevalence,
+    log4r,
+    PatientProfiles,
+    plotly,
+    R6,
+    shiny,
+    shinydashboard,
+    stats,
+    survival,
+    utils
+Suggests: 
+    CirceR,
+    DBI,
+    duckdb,
+    RPostgres,
+    SqlRender,
+    TestGenerator,
+    testthat (>= 3.0.0),
+    withr
+Remotes:
+    OHDSI/CirceR
+Config/testthat/edition: 3
+Config/testthat/parallel: true
+Config/roxygen2/version: 8.0.0

@@ -1,0 +1,2400 @@
+{
+  "person": [
+    {
+      "person_id": 1,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    },
+    {
+      "person_id": 2,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    },
+    {
+      "person_id": 3,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 4,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 5,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 6,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 7,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 8,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 11,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 12,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 13,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 14,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 15,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 16,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 17,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 18,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 21,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 22,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 23,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 24,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 25,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 26,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 27,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 28,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 31,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 32,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 33,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 34,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 35,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 36,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 37,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 38,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 41,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 42,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 43,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 44,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 45,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 46,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 47,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 48,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 51,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 52,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 53,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 54,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 55,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 56,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 57,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 61,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 62,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 63,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 64,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 65,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 66,
+      "gender_concept_id": 8507,
+      "year_of_birth": 2007
+    },
+    {
+      "person_id": 71,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 72,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 73,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 74,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 75,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 81,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 82,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 83,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 84,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 91,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 92,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 93,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 101,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    },
+    {
+      "person_id": 102,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1980
+    },
+    {
+      "person_id": 111,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1940
+    }
+  ],
+  "observation_period": [
+    {
+      "observation_period_id": 1,
+      "person_id": 1,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 2,
+      "person_id": 2,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 3,
+      "person_id": 3,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 4,
+      "person_id": 4,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 5,
+      "person_id": 5,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 6,
+      "person_id": 6,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 7,
+      "person_id": 7,
+      "observation_period_start_date": "2010-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 8,
+      "person_id": 8,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2018-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 9,
+      "person_id": 11,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 10,
+      "person_id": 12,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 11,
+      "person_id": 13,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 12,
+      "person_id": 14,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 13,
+      "person_id": 15,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 14,
+      "person_id": 16,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 15,
+      "person_id": 17,
+      "observation_period_start_date": "2010-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 16,
+      "person_id": 18,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2018-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 17,
+      "person_id": 21,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 18,
+      "person_id": 22,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 19,
+      "person_id": 23,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 20,
+      "person_id": 24,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 21,
+      "person_id": 25,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 22,
+      "person_id": 26,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 23,
+      "person_id": 27,
+      "observation_period_start_date": "2010-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 24,
+      "person_id": 28,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2018-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 25,
+      "person_id": 31,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 26,
+      "person_id": 32,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 27,
+      "person_id": 33,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 28,
+      "person_id": 34,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 29,
+      "person_id": 35,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 30,
+      "person_id": 36,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 31,
+      "person_id": 37,
+      "observation_period_start_date": "2010-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 32,
+      "person_id": 38,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2018-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 33,
+      "person_id": 41,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 34,
+      "person_id": 42,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 35,
+      "person_id": 43,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 36,
+      "person_id": 44,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 37,
+      "person_id": 45,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 38,
+      "person_id": 46,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 39,
+      "person_id": 47,
+      "observation_period_start_date": "2010-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 40,
+      "person_id": 48,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2018-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 41,
+      "person_id": 51,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 42,
+      "person_id": 52,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 43,
+      "person_id": 53,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 44,
+      "person_id": 54,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 45,
+      "person_id": 55,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 46,
+      "person_id": 56,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 47,
+      "person_id": 57,
+      "observation_period_start_date": "2010-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 48,
+      "person_id": 61,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 49,
+      "person_id": 62,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 50,
+      "person_id": 63,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 51,
+      "person_id": 64,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 52,
+      "person_id": 65,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 53,
+      "person_id": 66,
+      "observation_period_start_date": "2007-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 54,
+      "person_id": 71,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 55,
+      "person_id": 72,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 56,
+      "person_id": 73,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 57,
+      "person_id": 74,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 58,
+      "person_id": 75,
+      "observation_period_start_date": "2017-01-01",
+      "observation_period_end_date": "2022-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 59,
+      "person_id": 81,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 60,
+      "person_id": 82,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 61,
+      "person_id": 83,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 62,
+      "person_id": 84,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 63,
+      "person_id": 91,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 64,
+      "person_id": 92,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 65,
+      "person_id": 93,
+      "observation_period_start_date": "2000-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 66,
+      "person_id": 101,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 67,
+      "person_id": 102,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    },
+    {
+      "observation_period_id": 68,
+      "person_id": 111,
+      "observation_period_start_date": "1990-01-01",
+      "observation_period_end_date": "2020-01-01",
+      "period_type_concept_id": 32880
+    }
+  ],
+  "visit_occurrence": [
+    {
+      "visit_occurrence_id": 1,
+      "person_id": 1,
+      "visit_concept_id": 9201,
+      "visit_start_date": "1995-01-01",
+      "visit_end_date": "1995-01-01",
+      "visit_type_concept_id": 32817,
+      "visit_source_concept_id": 0
+    },
+    {
+      "visit_occurrence_id": 2,
+      "person_id": 2,
+      "visit_concept_id": 9201,
+      "visit_start_date": "2000-01-01",
+      "visit_end_date": "2000-01-01",
+      "visit_type_concept_id": 32817,
+      "visit_source_concept_id": 0
+    }
+  ],
+  "visit_detail": [
+    {
+      "visit_detail_id": 1,
+      "person_id": 1,
+      "visit_detail_concept_id": 9201,
+      "visit_detail_start_date": "1995-01-01",
+      "visit_detail_end_date": "1995-01-01",
+      "visit_detail_type_concept_id": 32817,
+      "visit_detail_source_concept_id": 0,
+      "visit_occurrence_id": 1
+    },
+    {
+      "visit_detail_id": 2,
+      "person_id": 2,
+      "visit_detail_concept_id": 9201,
+      "visit_detail_start_date": "2000-01-01",
+      "visit_detail_end_date": "2000-01-01",
+      "visit_detail_type_concept_id": 32817,
+      "visit_detail_source_concept_id": 0,
+      "visit_occurrence_id": 2
+    }
+  ],
+  "condition_occurrence": [
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 1,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 1,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 1,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 2,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 2,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 3,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 4,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 4,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 5,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 5,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 5,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 6,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 7,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2008-01-01",
+      "condition_end_date": "2008-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 7,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2011-01-01",
+      "condition_end_date": "2011-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 8,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2010-01-01",
+      "condition_end_date": "2010-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 11,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 11,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 11,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 12,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 12,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 13,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 14,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 14,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 15,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 15,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 15,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 16,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 17,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2008-01-01",
+      "condition_end_date": "2008-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 17,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2011-01-01",
+      "condition_end_date": "2011-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 18,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2010-01-01",
+      "condition_end_date": "2010-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 21,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 21,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 21,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 22,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 22,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 23,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 24,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 24,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 25,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 25,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 25,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 26,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 27,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2008-01-01",
+      "condition_end_date": "2008-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 27,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2011-01-01",
+      "condition_end_date": "2011-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 28,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2010-01-01",
+      "condition_end_date": "2010-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 31,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 31,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 31,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 32,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 32,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 33,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 34,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 34,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 35,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 35,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 35,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 36,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 37,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2008-01-01",
+      "condition_end_date": "2008-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 37,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2011-01-01",
+      "condition_end_date": "2011-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 38,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2010-01-01",
+      "condition_end_date": "2010-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 41,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 41,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 41,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 42,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 42,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 43,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 44,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 44,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 45,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 45,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 45,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 46,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 47,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2008-01-01",
+      "condition_end_date": "2008-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 47,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2011-01-01",
+      "condition_end_date": "2011-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 48,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2010-01-01",
+      "condition_end_date": "2010-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 51,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 51,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 51,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 52,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 52,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 53,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 54,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 54,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 55,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 55,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 55,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 56,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 57,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2008-01-01",
+      "condition_end_date": "2008-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 57,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2011-01-01",
+      "condition_end_date": "2011-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 61,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 61,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 61,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 62,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 62,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 63,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 64,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 64,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 65,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 65,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 65,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 66,
+      "condition_concept_id": 254320,
+      "condition_start_date": "2007-01-01",
+      "condition_end_date": "2007-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 71,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 71,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 71,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 72,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 72,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 73,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 74,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 74,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 75,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2017-01-01",
+      "condition_end_date": "2017-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 75,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 75,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2019-01-01",
+      "condition_end_date": "2019-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 81,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 81,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 81,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 82,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 82,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 83,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 84,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2009-01-01",
+      "condition_end_date": "2009-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 84,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2012-01-01",
+      "condition_end_date": "2012-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 91,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 91,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 91,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 92,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 92,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 93,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2001-01-01",
+      "condition_end_date": "2001-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 101,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 101,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 101,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 102,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1992-01-01",
+      "condition_end_date": "1992-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 102,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2018-01-01",
+      "condition_end_date": "2018-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 1,
+      "person_id": 111,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1995-01-01",
+      "condition_end_date": "1995-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 2,
+      "person_id": 111,
+      "condition_concept_id": 199754,
+      "condition_start_date": "1996-01-01",
+      "condition_end_date": "1996-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    },
+    {
+      "condition_occurrence_id": 3,
+      "person_id": 111,
+      "condition_concept_id": 199754,
+      "condition_start_date": "2000-01-01",
+      "condition_end_date": "2000-01-01",
+      "condition_type_concept_id": 32817,
+      "condition_status_concept_id": 0,
+      "condition_source_concept_id": 0
+    }
+  ],
+  "death": [
+    {
+      "person_id": 1,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 2,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 3,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 4,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 8,
+      "death_date": "2018-01-01"
+    },
+    {
+      "person_id": 11,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 12,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 13,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 14,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 18,
+      "death_date": "2018-01-01"
+    },
+    {
+      "person_id": 21,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 22,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 23,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 24,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 28,
+      "death_date": "2018-01-01"
+    },
+    {
+      "person_id": 31,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 32,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 33,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 34,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 38,
+      "death_date": "2018-01-01"
+    },
+    {
+      "person_id": 41,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 42,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 43,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 44,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 48,
+      "death_date": "2018-01-01"
+    },
+    {
+      "person_id": 51,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 52,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 53,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 54,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 61,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 62,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 63,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 64,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 71,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 72,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 73,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 74,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 81,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 82,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 83,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 84,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 91,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 92,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 93,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 101,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 102,
+      "death_date": "2020-01-01"
+    },
+    {
+      "person_id": 111,
+      "death_date": "2020-01-01"
+    }
+  ]
+}
